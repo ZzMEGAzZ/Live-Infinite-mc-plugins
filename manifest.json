@@ -2908,6 +2908,30 @@
     "category": "effects",
     "versions": [
       {
+        "version": "3.1.3",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "2b671835f2987646ca02a132489622e463260022b24657fe1483f042cd51a107",
+        "file": "li-survival-3.1.3.jar",
+        "tag": "plugin-li-survival-v3.1.3",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "มอนสเตอร์ที่ทำร้ายผู้เล่นทุกตัว (ซอมบี้, สเกเลตัน, ครีปเปอร์, พิกลิน, วอร์เดน, ผึ้งโกรธ, กระต่ายนักฆ่า ฯลฯ) จะเล็งผู้เล่นทันทีหลังถูกเสกและติดตามต่ออัตโนมัติ",
+          "มังกร Ender Dragon (spawnDragon / spawnRandomBoss) เล็งและพุ่งชาร์จผู้เล่นแทนการบินกลับไปพิกัด 0 0 0",
+          "แพ็กสกินครีปเปอร์ถูกบังคับให้โหลดและใช้งาน (required = true) พร้อมตัดการเชื่อมต่อผู้เล่น Java ที่ปฏิเสธแพ็ก และเพิ่ม log ตรวจสอบการโหลดแพ็ก",
+          "jar นี้ผ่าน ProGuard obfuscate แล้ว — ไม่ใช่ jar เดียวกับที่ build ได้ตรงๆ จากซอร์ส เหมือนทุกเวอร์ชันก่อนหน้า"
+        ]
+      },
+      {
         "version": "3.1.2",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

@@ -3130,6 +3130,28 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.1",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "2a695d6495b0675fb261336610e5f04952f76f0ef8f5c88899ee165fc5c587e0",
+        "file": "frozen-sandbox-0.1.1.jar",
+        "tag": "plugin-frozen-sandbox-v0.1.1",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "เปิด map และ sky เป็นค่าเริ่มต้นทันทีเมื่อสร้างเซิร์ฟเวอร์ใหม่ (เห็นปราสาท สะพาน หมู่บ้าน ป่า และแสงเหนือทันที)",
+          "รวมฟีเจอร์แมพ 6 ชิ้นส่วน, /frozen lastthree และ animation ใหม่จาก 0.1.0"
+        ]
+      },
+      {
         "version": "0.1.0",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

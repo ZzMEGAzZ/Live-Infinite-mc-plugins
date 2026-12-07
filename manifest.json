@@ -3121,5 +3121,37 @@
         ]
       }
     ]
+  },
+  {
+    "id": "frozen-sandbox",
+    "name": "Frost Kingdom",
+    "banner": "",
+    "description": "Winter ice-palace sandbox-clear minigame — clear the snow pile on the arena platform while viewers trigger blizzards, icebergs, snowmen, and frost giants.",
+    "category": "minigame",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "529d31a9d7a969fc704755a7bbeb027b5edff1b72839c24f8a0b6d05e2053c3b",
+        "file": "frozen-sandbox-0.1.0.jar",
+        "tag": "plugin-frozen-sandbox-v0.1.0",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "แมพปราสาทน้ำแข็ง หมู่บ้านท่าเรือ สะพานน้ำแข็ง และภูเขาหิมะครบชุด (รองรับ map on/off/rebuild)",
+          "รองรับ /frozen lastthree (หน่วง 3-2-1 ท้ายเกม 3/4/5 วินาที เหมือน Lava Chicken)",
+          "อัปเกรด animation ของเอฟเฟกต์ทั้งหมด พร้อมระบบ Auto Win เชื่อมตัวนับวิน Live Infinite"
+        ]
+      }
+    ]
   }
 ]

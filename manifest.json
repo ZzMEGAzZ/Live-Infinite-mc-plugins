@@ -3130,6 +3130,30 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.2",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "7d20874f1e8fdbd261b6b1f1fc4846dbb6cdc7046bfb396d53cc2171447210ab",
+        "file": "frozen-sandbox-0.1.2.jar",
+        "tag": "plugin-frozen-sandbox-v0.1.2",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "พลั่วขุดหิมะปรับขนาดได้ 1×1 ถึง 6×6 (`/frozen digsize`)",
+          "บัฟขุดไว (`haste`) + บอลไฟปาละลายหิมะ 3×3 (`fireball`) และ 6×6 (`megafireball`)",
+          "หิมะที่ตกรอบนอกพื้นที่เล่นหายไปทันที + ปิดการดรอปของในแมพทั้งหมด",
+          "เสียงนับเวลาถอยหลัง, แสงเหนือที่ชัดขึ้น, ปรับเวลา Day/Sunset/Night/Midnight และเพิ่มความสว่างตอนกลางคืน"
+        ]
+      },
+      {
         "version": "0.1.1",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

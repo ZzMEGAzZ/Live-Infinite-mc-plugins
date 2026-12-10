@@ -3129,6 +3129,30 @@
     "description": "Winter ice-palace sandbox-clear minigame — clear the snow pile on the arena platform while viewers trigger blizzards, icebergs, snowmen, and frost giants.",
     "category": "minigame",
     "versions": [
+        {
+          "version": "0.2.0",
+          "mcVersionRange": "1.21.11",
+          "loaderCompat": [
+            "fabric"
+          ],
+          "sha256": "26b44aedc7b79c11d5dabd366dfec7a652fb95b4da227de367561582fddeac26",
+          "file": "frozen-sandbox-0.2.0.jar",
+          "tag": "plugin-frozen-sandbox-v0.2.0",
+          "dependencies": [
+            {
+              "id": "fabric-api",
+              "version": "0.141.6+1.21.11",
+              "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+              "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+            }
+          ],
+          "notes": [
+            "คำสั่งใหม่ หิมะตกทีละชั้นจากด้านบน เลือกสีได้ (`/frozen sandfall`)",
+            "หิมะเกินลิมิตความสูงจะถูกจำไว้และเติมให้จนครบ",
+            "พลั่วเข้าตัวผู้เล่นอัตโนมัติ สนามเริ่มต้น 8×8 และไม่จำกัดจำนวนคำสั่ง",
+            "รองรับภาษา ไทย อังกฤษ จีน ญี่ปุ่น เวียดนาม อินโดนีเซีย"
+          ]
+        },
       {
         "version": "0.1.2",
         "mcVersionRange": "1.21.11",

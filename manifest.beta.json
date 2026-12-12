@@ -1,0 +1,37 @@
+[
+  {
+    "id": "li-fishing",
+    "name": "Fishing Challenge",
+    "banner": "",
+    "description": "มินิเกมตกปลาเก็บวิน — สะสมน้ำหนัก/จำนวน/มูลค่าให้ถึงเป้าแล้วรักษาไว้จนครบเวลา คนดูส่งเบ็ด บัฟ ของแกล้ง และแมวขโมยปลา",
+    "category": "minigame",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "80be2e2df506dd7059236a78b045e2442e34b5d053cf79948d25f52eb96cc806",
+        "file": "li-fishing-0.1.0.jar",
+        "tag": "plugin-li-fishing-v0.1.0",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "รุ่นแรก (beta) — ตกปลาเก็บน้ำหนัก/จำนวน/มูลค่า, คนดูส่งเบ็ด บัฟ ของแกล้ง และแมวขโมยปลา; แมวที่ถูกแกล้งใช้ชื่อคนส่ง และมีฝนทองเมื่อชนะรอบ",
+          "ต้องใช้ Fabric 1.21.11 + Java 21 + Fabric API 0.141.6+1.21.11",
+          "ต้องมีผู้เล่น Java Edition (resource pack HUD ไม่รองรับ Bedrock)",
+          "เซิร์ฟเวอร์ต้องตั้ง pause-when-empty-seconds=0 (แอปตั้งให้อัตโนมัติ)",
+          "แมพรุ่งก่อนอัปเดตนี้ (ใช้ palette เก่า) ต้องสั่ง /lifish map remove ด้วยไฟล์ jar เก่าก่อนอัปเดต / A map built with the old palette must be removed with /lifish map remove using the OLD jar before updating",
+          "ของตกแต่งในแมพไม่ใช่แร่/ทองจริงแล้ว และสั่ง /lifish map build ซ้ำบนแมพที่สมบูรณ์จะไม่ทำอะไร / Map decor is no longer real ore or gold blocks, and repeating /lifish map build on a complete map is a no-op"
+        ]
+      }
+    ]
+  }
+]

@@ -3130,6 +3130,30 @@
     "category": "minigame",
     "versions": [
         {
+          "version": "0.2.1",
+          "mcVersionRange": "1.21.11",
+          "loaderCompat": [
+            "fabric"
+          ],
+          "sha256": "4adc93a41668f8b29d3737c5ac542991acfa82f9715fefd556ca6515ec867d83",
+          "file": "frozen-sandbox-0.2.1.jar",
+          "tag": "plugin-frozen-sandbox-v0.2.1",
+          "dependencies": [
+            {
+              "id": "fabric-api",
+              "version": "0.141.6+1.21.11",
+              "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+              "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+            }
+          ],
+          "notes": [
+            "แอดมินที่เป็น OP พิมพ์คำสั่ง `/frozen` ในเกมได้แล้ว",
+            "ถ้าเซิร์ฟเวอร์ยังไม่มี OP เลย (รวมถึงเซิร์ฟเวอร์เดิมของคุณหลังอัปเดตนี้) ผู้เล่นคนแรกที่เข้าจะได้เป็น OP อัตโนมัติ ครั้งเดียว — เข้าเซิร์ฟเวอร์ของตัวเองก่อนคนอื่น หรือตั้ง OP ให้ตัวเองก่อนรีสตาร์ต",
+            "เลือกให้ผู้เล่นได้พลั่ว พิกแอ็กซ์ หรือทั้งคู่ (`/frozen tools`)",
+            "ผู้เล่นในสนามไม่หิว"
+          ]
+        },
+        {
           "version": "0.2.0",
           "mcVersionRange": "1.21.11",
           "loaderCompat": [

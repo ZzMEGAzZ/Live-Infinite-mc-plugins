@@ -3130,6 +3130,30 @@
     "category": "minigame",
     "versions": [
         {
+          "version": "0.2.3",
+          "mcVersionRange": "1.21.11",
+          "loaderCompat": [
+            "fabric"
+          ],
+          "sha256": "3cc8fe44f28e47fca4473222f466c97bd5485f95e4d5f98ce8cf87f34ce8c97b",
+          "file": "frozen-sandbox-0.2.3.jar",
+          "tag": "plugin-frozen-sandbox-v0.2.3",
+          "dependencies": [
+            {
+              "id": "fabric-api",
+              "version": "0.141.6+1.21.11",
+              "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+              "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+            }
+          ],
+          "notes": [
+            "น้ำแข็งที่ลอยอยู่จะตกลงพื้นอัตโนมัติเมื่อขุดบล็อกด้านล่างออก (รวมถึงหลุมระเบิดและลูกไฟ) / Unsupported ice now falls to the floor when blocks underneath are dug out, melted, or exploded",
+            "เปิดให้บินในโหมด Survival ได้เป็นค่าเริ่มต้น (allowFlight) / Enabled flight in Survival mode by default",
+            "ลดความแลค: cache Scoreboard HUD, ลดความถี่การสแกน entity/particle ท้องฟ้า และลด neighbor update เวลาขุดกว้าง / Reduced lag via HUD diff-caching, throttled entity/sky scans, and listener-only area dig",
+            "เพิ่ม 5 เอฟเฟกต์อลังการใหม่: ฝนดาวตกน้ำแข็ง (meteor), พายุแสงเหนือ (aurorastorm), วงแหวนระเบิดน้ำแข็ง (frostnova), น้ำพุน้ำแข็งยักษ์ (geyser) และฝนผลึกคริสตัล (crystalrain) / Added 5 epic effects: meteor, aurorastorm, frostnova, geyser, and crystalrain"
+          ]
+        },
+        {
           "version": "0.2.2",
           "mcVersionRange": "1.21.11",
           "loaderCompat": [

@@ -3299,11 +3299,38 @@
   },
   {
     "id": "li-fishing",
-    "name": "Fishing Challenge",
+    "name": "FishCraft",
     "banner": "",
     "description": "มินิเกมตกปลาเก็บวิน — สะสมน้ำหนัก/จำนวน/มูลค่าให้ถึงเป้าแล้วรักษาไว้จนครบเวลา คนดูส่งเบ็ด บัฟ ของแกล้ง และแมวขโมยปลา",
     "category": "minigame",
     "versions": [
+      {
+        "version": "0.1.4",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "8c016d89fedd08639e5938873bc3b61af55b1ee2356918e39ec55f09ce9156cf",
+        "file": "li-fishing-0.1.4.jar",
+        "tag": "plugin-li-fishing-v0.1.4",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "รุ่น 0.1.4 (stable) — เปลี่ยนชื่อเกมเป็น ปลาCraft (ภาษาอื่นแสดง FishCraft) / The game is now called FishCraft (ปลาCraft in Thai)",
+          "ปลาแต่ละชนิดมีรูปของตัวเอง และปลากลายพันธุ์มีแสงวิบวับสีต่างกัน (เฉพาะปลาที่จับได้หลังอัปเดต ผู้เล่นต้องกดยอมรับ resource pack) / Every fish has its own picture and mutated fish shimmer in their own colour (new catches only; players must accept the resource pack)",
+          "เปลี่ยนภาษาในเกมได้ 6 ภาษา: ไทย อังกฤษ จีน ญี่ปุ่น เวียดนาม อินโดนีเซีย ค่าเริ่มต้นคือภาษาไทย / In-game text in 6 languages: Thai, English, Chinese, Japanese, Vietnamese, Indonesian; default is Thai",
+          "ปรับความยาก ขนาดหลอด ความเร็วปลา เกจขึ้น/ลง การกระตุกของปลา และเวลารักษาเป้าได้จากหน้าตั้งค่าเกมในแอป (ต้องใช้แอป Live Infinite 2.9.0 ขึ้นไป) / Tune difficulty, bar size, fish speed, gauge gain/drain, fish yanks and hold time from the game settings in the app (needs Live Infinite app 2.9.0 or newer)",
+          "ต้องใช้ Fabric 1.21.11 + Java 21 + Fabric API 0.141.6+1.21.11",
+          "ต้องมีผู้เล่น Java Edition (resource pack HUD ไม่รองรับ Bedrock)",
+          "เซิร์ฟเวอร์ต้องตั้ง pause-when-empty-seconds=0 (แอปตั้งให้อัตโนมัติ)"
+        ]
+      },
       {
         "version": "0.1.3",
         "mcVersionRange": "1.21.11",

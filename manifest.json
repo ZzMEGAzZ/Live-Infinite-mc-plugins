@@ -3305,6 +3305,32 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.5",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "2fe325d3c4d308b7dfe06e8fc4610915f01c2a8648c33418b074eb430c100e51",
+        "file": "li-fishing-0.1.5.jar",
+        "tag": "plugin-li-fishing-v0.1.5",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "เกาะหิมะ 91 × 89 บล็อก พร้อมหมู่บ้านภูเขา ป่าสน ธารน้ำแข็ง และหอดูแสงเหนือ / Explore a 91 × 89-block Snow Island with alpine chalets, spruce woods, glaciers and the Aurora Observatory.",
+          "ใช้ /lifish map build เพื่อเพิ่มเกาะหิมะในโลกเดิม แล้วใช้ /fishwarp snow หรือ /fishwarp main วาร์ปข้ามเกาะ / Run /lifish map build to extend the existing map, then use /fishwarp snow or /fishwarp main to travel between islands.",
+          "เพิ่มปลาเฉพาะเกาะหิมะ 12 ชนิด พร้อมภาพและเอฟเฟกต์กลายพันธุ์ รวม Fishdex 27 ชนิด / Catch 12 Snow Island species with custom sprites and mutation shimmer, bringing the Fishdex to 27 species.",
+          "ตกปลาบนเกาะหิมะด้วยการเล็งวงแล้วคลิกขวา พลาดแล้วเกจลด ปลาแรร์ขึ้นมีเป้ามากขึ้น ส่วนจังหวะกระชากให้เล็งค้างจนพ้น / Aim and right-click rings to reel in fish. Misses drain the gauge, rarity increases target difficulty, and yanks require a steady aim.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11.",
+          "ตั้ง pause-when-empty-seconds=0 สำหรับเซิร์ฟเวอร์ตกปลา (Live Infinite ตั้งให้อัตโนมัติ) / Set pause-when-empty-seconds=0 for the fishing server (Live Infinite sets this automatically)."
+        ]
+      },
+      {
         "version": "0.1.4",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

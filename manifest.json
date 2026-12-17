@@ -3305,6 +3305,30 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.6",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "22198e5cd698ab685bc752c9cf87b70d9160c7824d951fc63f848784b3f58abd",
+        "file": "li-fishing-0.1.6.jar",
+        "tag": "plugin-li-fishing-v0.1.6",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "ปลากระชากบนเกาะหิมะจะกระตุกกล้องสุ่ม ให้ขยับเมาส์ประคองเป้าในวงที่อยู่กับที่ / Snow Island yanks now jolt the camera in random directions. Counter-steer to keep your crosshair in the fixed ring.",
+          "เกจโฟกัสเพิ่มเมื่อเล็งในวงและลดเมื่อหลุดวง เติมให้เต็มภายใน 8 วินาทีเพื่อดึงปลาต่อ / Focus rises inside the ring and drains outside it. Fill it within 8 seconds to resume reeling.",
+          "Yank บนเกาะแรกยังใช้กติกาเดิม / The original island keeps its existing Yank mechanic.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.5",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

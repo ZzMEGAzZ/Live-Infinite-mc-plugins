@@ -91,5 +91,38 @@
         ]
       }
     ]
+  },
+  {
+    "id": "crystal-depths",
+    "name": "Crystal Depths",
+    "banner": "",
+    "description": "มินิเกมขุดเหมืองคริสตัล — ขุดแร่ให้ครบเป้าก่อนหมดเวลา คนดูส่งของช่วยหรือแกล้ง (ถ้ำถล่ม ลาวารั่ว โจรขโมยแร่) พร้อมบอส Prism Golem",
+    "category": "minigame",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "6800474d5c46b979aec1d83a713539e77fcfe87d2be87e362a11a1139b17d177",
+        "file": "crystal-depths-0.1.0.jar",
+        "tag": "plugin-crystal-depths-v0.1.0",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "รุ่นแรก 0.1.0 (beta) — ขุดเหมืองใต้ดินให้ครบเป้าก่อนหมดเวลา ยอดติดลบได้ / First release 0.1.0 (beta): mine the underground map to the goal before time runs out; the count can go negative",
+          "คนดูส่งของช่วย แกล้ง หรืออีเวนต์สนุกได้ และมีบอส Prism Golem / Viewers can send help, troll and fun events, plus the Prism Golem boss",
+          "ต้องใช้ Fabric 1.21.11 + Java 21 + Fabric API 0.141.6+1.21.11 / Requires Fabric 1.21.11, Java 21 and Fabric API 0.141.6+1.21.11",
+          "เซิร์ฟเวอร์ต้องตั้ง pause-when-empty-seconds=0 (แอปตั้งให้อัตโนมัติ) / The server needs pause-when-empty-seconds=0 (the app sets it automatically)"
+        ]
+      }
+    ]
   }
 ]

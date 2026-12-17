@@ -3305,6 +3305,30 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.7",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "cb9686e47cfe4e3f7f61c595c68cce5f5299c346c308100a6b9a2d604948c9ff",
+        "file": "li-fishing-0.1.7.jar",
+        "tag": "plugin-li-fishing-v0.1.7",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "เกจโฟกัสตอน Yank บนเกาะหิมะขึ้นกับความหายากของปลา Rare, Epic และ Mythic ต้องสะสมโฟกัสสุทธิ 1.5, 1.8 และ 2.1 วินาทีตามลำดับ / Snow Island Yank Focus scales with rarity. Rare, Epic, and Mythic require 1.5, 1.8, and 2.1 seconds of net Focus respectively.",
+          "ปลาแรร์ขึ้นใช้วงเล็กลงและกล้องกระตุกถี่ขึ้น เกจลดเมื่อเล็งหลุดวง และมีเวลา 8 วินาทีต่อ Yank / Rarer fish have tighter aim rings and more frequent camera tugs. Focus drains outside the ring, with an 8-second deadline per Yank.",
+          "ระดับความหายากจะแสดงบนแถบโฟกัส / The Focus bar now shows catch rarity.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.6",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

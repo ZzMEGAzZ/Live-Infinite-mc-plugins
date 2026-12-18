@@ -3305,6 +3305,30 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.9",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "c351d11a8a8ba8b5da069cb32db06e1dfb328e0ebfba2e5a4a70d42d55f057b3",
+        "file": "li-fishing-0.1.9.jar",
+        "tag": "plugin-li-fishing-v0.1.9",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "เบ็ดทั้ง 6 ชนิดมีสกิน Pixel Art ก่อนและหลังเหวี่ยง / All six rod types have pixel-art skins for both uncast and cast states.",
+          "เพิ่มอนุภาคสีเฉพาะชนิดเบ็ดตอนเหวี่ยงและตอนทุ่นลอยน้ำ / Each rod has its own particle color during casting and while the bobber floats.",
+          "ค่าสเตตัสและกติกาเบ็ดยังเหมือนเดิม เบ็ดจากแพ็กอื่นที่มีโมเดลของตัวเองยังใช้โมเดลเดิม ผู้เล่นที่ไม่ได้ใช้แพ็กยังเห็นเบ็ดแบบ vanilla / Rod stats and rules are unchanged. Existing custom models from other packs are preserved, and players without the pack still see the vanilla rod.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.8",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

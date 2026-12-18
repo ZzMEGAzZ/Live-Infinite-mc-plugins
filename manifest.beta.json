@@ -100,6 +100,31 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.2.0",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "96f4c8c9a2636bff0f35385e50a8bee8f05ff3358f7b1ec58ed9b5162094bb8d",
+        "file": "crystal-depths-0.2.0.jar",
+        "tag": "plugin-crystal-depths-v0.2.0",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "0.2.0 (beta) — แมพใหม่ 2 แมพ: Magma Forge และ Lush Grotto มีบอสใหม่ 2 ตัว / 0.2.0 (beta): 2 new maps, Magma Forge and Lush Grotto, with 2 new bosses",
+          "คนดูเลือกทีมช่วยหรือแกล้งได้ มีโหวตเลือกของวิเศษ และมอนสเตอร์ใหม่ / Viewers can join the Help or Troll team, vote for a relic, and meet new mobs",
+          "มีมิวเทเตอร์เปลี่ยนกติการอบนั้น และ Director ช่วยปรับความสนุก (เปิดจากแอปเท่านั้น) / Mutators change the rules of a round, and a Director can tune the fun (only on when the app turns it on)",
+          "ต้องใช้ Fabric 1.21.11 + Java 21 + Fabric API 0.141.6+1.21.11 / Requires Fabric 1.21.11, Java 21 and Fabric API 0.141.6+1.21.11",
+          "เซิร์ฟเวอร์ต้องตั้ง pause-when-empty-seconds=0 (แอปตั้งให้อัตโนมัติ) / The server needs pause-when-empty-seconds=0 (the app sets it automatically)"
+        ]
+      },
+      {
         "version": "0.1.0",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

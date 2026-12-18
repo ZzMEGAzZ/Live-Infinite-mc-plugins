@@ -3305,6 +3305,32 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.8",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "e0376c7067d17b310effc81f39b3b4204d3ca26a9b8fad764bee8d2f0e699aa9",
+        "file": "li-fishing-0.1.8.jar",
+        "tag": "plugin-li-fishing-v0.1.8",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "วงวาร์ปสองทางเชื่อมหมู่บ้านกับเกาะหิมะ โลกใหม่สร้างสองเกาะและพาผู้เล่นคนแรกไปหมู่บ้านเมื่อเข้า Overworld / Two-way warp circles link the village and Snow Island. New worlds build both islands and send the first Overworld player to the village.",
+          "เป้าคลิกเกาะหิมะเห็นชัดขึ้น และ Yank ใช้แรงดันกล้องต่อเนื่องที่เบาลง เกจ Focus ยังขึ้นกับความหายากของปลา / Snow Island click targets are clearer, and Yank applies gentler continuous camera pressure. Focus still scales with catch rarity.",
+          "ซ่อนชื่อของที่ติดเบ็ดทั่วไปจนกว่าจะตกสำเร็จ บอสสุ่มเกิดห่างขึ้นและยื้อได้นานขึ้น ปรับจุดเกิดแมวขโมยปลาให้พ้นตัวผู้เล่น / Ordinary catch names stay hidden until landed. Random bosses appear less often and can be fought longer. Thief cats spawn clear of the player.",
+          "ขยะปกติทั้ง 9 ชนิดมีภาพเฉพาะของตัวเอง / All nine ordinary junk catches have unique sprites.",
+          "เพิ่มภาพแขวนผนังง้อม ๆ ระดับ Unseen Trash มีโอกาส 0.05% ต่อการติดเบ็ดที่เข้าเงื่อนไข และตกง่ายระดับขยะ / The Ngom Ngom wall portrait is Unseen Trash with a 0.05% chance per eligible bite and ordinary junk difficulty.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.7",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

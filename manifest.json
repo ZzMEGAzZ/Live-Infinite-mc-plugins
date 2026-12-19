@@ -3305,6 +3305,32 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.10",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "7233532b6c91c95ca331a7b759daa25dcde4ecf06e23acf930dbe4d4f9de31af",
+        "file": "li-fishing-0.1.10.jar",
+        "tag": "plugin-li-fishing-v0.1.10",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "เพิ่มปลา 19 ชนิด รวม 46 ชนิดในสองเกาะ จัด Tier T0–T7 และราคาพื้นฐานตามคู่มือ / Adds 19 fish for a total of 46 across both islands, with guide-based T0–T7 tiers and base values.",
+          "เปิดสมุดปลาส่วนตัวด้วย /fishdex ปลาที่ยังไม่เคยตกเป็นเงาดำ คลิกดูจำนวนที่ตก Mutation ที่พบ และน้ำหนักสูงสุด / Open your personal Fishdex with /fishdex. Undiscovered fish appear in silhouette. View catch counts, discovered mutations and personal best weights.",
+          "ภาพง้อม ๆ ระดับ Unseen มีโอกาสตกได้ 0.05% ต่อการติดเบ็ดที่เข้าเงื่อนไขของทั้งสองเกาะ / The Ngom Ngom Unseen portrait has a 0.05% chance per eligible bite on either island.",
+          "เพิ่มหมอกเช้า ฝนฟ้าร้อง และหิมะโปรยที่เกาะหิมะ / Adds morning mist, thunderstorms and Snow Island flurries.",
+          "เพิ่มคำสั่ง OP สำหรับเสกปลา ขยะ และ Unseen พร้อมป้องกันผู้เล่นทุบบล็อกที่แมพสร้างไว้ / Adds OP commands to spawn fish, junk and Unseen loot. Players cannot break generated map blocks.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.9",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

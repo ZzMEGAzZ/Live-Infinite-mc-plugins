@@ -3305,6 +3305,30 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.1.11",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "3273ffdd60219f6e112544c11f707722df8f5448d5a0c7a43a2913de51294366",
+        "file": "li-fishing-0.1.11.jar",
+        "tag": "plugin-li-fishing-v0.1.11",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "ปลาทั้งสองเกาะมี Mutation V.2 ครบ 18 สถานะ รวมปกติ พร้อมตัวคูณมูลค่าตามคู่มือ / Both islands have all 18 V.2 fish states, including Normal, with the guide’s value multipliers.",
+          "Mutation ทั้ง 17 แบบมีสีและเอฟเฟกต์เฉพาะตอนตกสำเร็จ / All 17 mutations have distinct colors and landing effects.",
+          "เปิดสมุดปลาดู Mutation ที่เคยตกได้ของแต่ละชนิด ประวัติเดิมยังอยู่ / Browse discovered mutations for each species in your Fishdex. Existing records carry over.",
+          "ต้องใช้ Minecraft Java 1.21.11, Fabric, Java 21 และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Fabric, Java 21 and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.1.10",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

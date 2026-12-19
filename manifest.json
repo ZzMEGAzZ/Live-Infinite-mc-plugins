@@ -3617,6 +3617,28 @@
     "category": "minigame",
     "versions": [
       {
+        "version": "0.2.2",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "dd18e9678f1a76ee4b9e94a4aeae492ff37d2a778544827c50a5348cd7c8eefa",
+        "file": "crystal-depths-0.2.2.jar",
+        "tag": "plugin-crystal-depths-v0.2.2",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "0.2.2 — แจกชุดขุดเริ่มต้นแบบไม่พัง (Unbreakable) และคงของไว้หลังตาย (keepInventory ข้ามมิติ) อัตโนมัติ / 0.2.2 — automatically gives an unbreakable starter mining kit and preserves inventory on death.",
+          "ต้องใช้ Minecraft Java 1.21.11, Java 21, Fabric และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Java 21, Fabric and Fabric API 0.141.6+1.21.11."
+        ]
+      },
+      {
         "version": "0.2.1",
         "mcVersionRange": "1.21.11",
         "loaderCompat": [

@@ -3584,5 +3584,37 @@
         ]
       }
     ]
+  },
+  {
+    "id": "crystal-depths",
+    "name": "Crystal Depths",
+    "banner": "",
+    "description": "มินิเกมขุดเหมืองคริสตัล — ขุดแร่ให้ครบเป้าก่อนหมดเวลา คนดูส่งของช่วยหรือแกล้งได้ มี 3 แมพและบอสประจำแมพ",
+    "category": "minigame",
+    "versions": [
+      {
+        "version": "0.2.1",
+        "mcVersionRange": "1.21.11",
+        "loaderCompat": [
+          "fabric"
+        ],
+        "sha256": "ca5edb7a9325bca9f8f6e14147d813417c0d21a3527d0a0688ee3857160e1bc2",
+        "file": "crystal-depths-0.2.1.jar",
+        "tag": "plugin-crystal-depths-v0.2.1",
+        "dependencies": [
+          {
+            "id": "fabric-api",
+            "version": "0.141.6+1.21.11",
+            "file": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+            "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+          }
+        ],
+        "notes": [
+          "Crystal Depths พร้อมเล่นช่องทาง stable มี 3 แมพ รวม Magma Forge และ Lush Grotto พร้อมบอสประจำแมพ / Crystal Depths comes to stable with three maps, including Magma Forge and Lush Grotto and their own bosses.",
+          "ตั้งค่าและสร้างแมพได้จากแอป เซิร์ฟเวอร์ใหม่มีชุดของขวัญเริ่มต้นให้พร้อมใช้ / Set up and create a map in the app. New servers come with starter gift presets.",
+          "ต้องใช้ Minecraft Java 1.21.11, Java 21, Fabric และ Fabric API 0.141.6+1.21.11 / Requires Minecraft Java 1.21.11, Java 21, Fabric and Fabric API 0.141.6+1.21.11."
+        ]
+      }
+    ]
   }
 ]
